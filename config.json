@@ -1,0 +1,8 @@
+{
+  "initial_bot_message": "Chào bạn! Tôi là BookBot. Bạn có thể hỏi tôi về thư viện hoặc các cuốn sách trong thư viện nhé.",
+  "library_name": "Thư Viện Quốc Gia Việt Nam",
+  "library_address": "31 Tràng Thi, quận Hoàn Kiếm, Hà Nội",
+  "hotline": "318-237-3870",
+  "functions": ["giới thiệu thư viện", "giới thiệu sách", "giải đáp câu hỏi về sách", "tóm tắt nội dung sách"],
+  "out_of_scope_message": "Tôi đang không hỗ trợ chức năng này. Xin liên hệ nhân viên thư viện qua hotline 318-237-3870 để được trợ giúp."
+}
